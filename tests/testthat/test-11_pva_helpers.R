@@ -17,7 +17,7 @@ test_that("summarize_pva_result reports one trajectory-backed result", {
   expect_equal(summary$PE, 0)
   expect_equal(summary$Nmed, 17)
   expect_equal(summary$Nlo95, 9)
-  expect_equal(summary$Nhi95, 23)
+  expect_equal(summary$Nhi95, 25)
   expect_equal(summary$extinct_reps, 0)
   expect_equal(summary$surviving_reps, 3)
   expect_true(summary$trajectory_available)

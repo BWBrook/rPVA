@@ -40,9 +40,9 @@ print(woodhen_tbl)
 
 Expected baseline comparison values:
 
-- `woodhen_no_intervention`: PE=0.666, Nmed=16
-- `woodhen_pig_control`: PE=0.566, Nmed=57
-- `woodhen_captive_pig`: PE=0.082, Nmed=119
+- `woodhen_no_intervention`: PE=0.519, Nmed=16
+- `woodhen_pig_control`: PE=0.315, Nmed=111
+- `woodhen_captive_pig`: PE=0.045, Nmed=128
 - `woodhen_rat_eradication`: PE=0.000, Nmed=996
 - `woodhen_future_baseline`: PE=0.000, Nmed=1082
 

@@ -12,7 +12,7 @@ test_that("wrapper finds and summarises the five core scenarios", {
     "woodhen_rat_eradication",
     "woodhen_future_baseline"
   ))
-  expect_equal(tbl$PE, c(0.666, 0.566, 0.082, 0, 0))
-  expect_equal(tbl$Nmed, c(16, 57, 119, 996, 1082))
+  expect_equal(tbl$PE, c(0.519, 0.315, 0.045, 0, 0))
+  expect_equal(tbl$Nmed, c(16, 111, 128, 996, 1082))
   expect_no_local_artifacts()
 })

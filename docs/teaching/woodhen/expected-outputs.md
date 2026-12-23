@@ -37,9 +37,9 @@ Reference table:
 
 | scenario                 | years | reps | PE   | Nmed | Nlo95 | Nhi95 |
 |-------------------------|------:|-----:|-----:|-----:|------:|------:|
-| woodhen_no_intervention  | 40 | 1000 | 0.666 | 16 | 1 | 31 |
-| woodhen_pig_control      | 40 | 1000 | 0.566 | 57 | 2 | 184 |
-| woodhen_captive_pig     | 40 | 1000 | 0.082 | 119 | 4 | 199 |
+| woodhen_no_intervention  | 40 | 1000 | 0.519 | 16 | 1 | 32 |
+| woodhen_pig_control      | 40 | 1000 | 0.315 | 111 | 3 | 199 |
+| woodhen_captive_pig     | 40 | 1000 | 0.045 | 128 | 4 | 203 |
 | woodhen_rat_eradication  | 5 | 1000 | 0.000 | 996 | 466 | 1404 |
 | woodhen_future_baseline  | 75 | 1000 | 0.000 | 1082 | 790 | 1442 |
 

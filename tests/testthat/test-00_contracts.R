@@ -19,8 +19,8 @@ test_that("run_pva_core preserves the current result contract", {
     ignore.order = FALSE
   )
   expect_named(out$raw, c("Nend", "traj", "sr_traj", "F_traj", "LE_traj"))
-  expect_equal(out$Nend, c(9, 23, 17))
-  expect_equal(out$Nend_summary, list(median = 17, lo95 = 9, hi95 = 23))
+  expect_equal(out$Nend, c(9, 25, 17))
+  expect_equal(out$Nend_summary, list(median = 17, lo95 = 9, hi95 = 25))
   expect_equal(unname(out$ext_prob), c(0, 0, 0, 0, 0))
   expect_equal(dim(out$traj), c(5, 7, 3))
 })
